@@ -2,6 +2,18 @@
     "items": [
         {
             "images": [
+                "../../images/gallery/2026-10-florida-seminar.webp"
+            ],
+            "description": "[2026.10 강원대학교 & University of Florida 연구연합세미나]"
+        },
+        {
+            "images": [
+                "../../images/gallery/2026-10-florida-tour.webp"
+            ],
+            "description": "[2026.10 University of Florida 캠퍼스 및 연구실 투어]"
+        },
+        {
+            "images": [
                 "../../images/gallery/2026-02-graduation.png"
             ],
             "description": "[2026.2 윤소영 박사졸업/우수학술연구상 수상]"
