@@ -2,6 +2,16 @@
 title = "SCI(E) Journals"
 weight = 0
 +++
+&#8291;97. Yoon S, Kim N, Lee M, Kim HO, Lim K, Ha SJ, Oh C, **Park JA***. Effect of environmental factors on attachment of Escherichia coli and Staphylococcus aureus to polypropylene microplastics, Environmental Research, 310, 2026
+
+&#8291;96. Choi JH, Yoon S, Kim N, Lee M, Kim HO, Lim K, Oh C, **Park JA***. Solar/peracetic acid process for inactivation of pathogenic bacteria and antibiotic-resistant bacteria and degradation of antibiotic resistance gene. Journal of Water Process Engineering, 92, 110712, 2026
+
+&#8291;95. Shin YR, Lee JS, Choi SJ, **Park JA**, Kim HO, Lim K, Jung JH*, Ha SJ*. Polyethylene Biodeterioration by Klebsiella Pneumoniae YRK111 and Functional Characterization of a Multicopper Oxidase with Variations in Catalytic Activity. Journal of Polymers and the Environment, 34(10), 245, 2026
+
+&#8291;94. Han J, Lim SY, Kim Y, Jeong D, Kim HO, Ha SJ, **Park JA**, Won YW, Lim K*. Functional Characteristics Derived from the Structural Design of Bispecific Antibodies. Pharmaceuticals, 19(8), 1245, 2026
+
+&#8291;93. Kim M, Choi J, Lee K, Lee S, Lee J, Park JA, Lim K, Ha SJ, Kim HO*. Waste-to-sensor upcycling of polyethylene terephthalate over Ag/Zr-MOF photocatalyst for microplastic degradation and AI-assisted heavy metal detection. Journal of Biological Engineering, 20, 100, 2026
+
 &#8291;92. Choi JH, Ko M, Yoon S, Kim N, Jang T, Lee M, **Park JA***. Removal of nanoplastics from aquatic environments using graphene oxide/chitosan sponges. Journal of Environmental Management, 398, 128458, 2026
 
 &#8291;91. Yoon S, Kim N, Lee J, Choi JH, Jang T, Lee M, Kim HO, Ha SJ, Lim KS, **Park JA***. Dual-method analysis of microplastics in lake and wastewater treatment effluents: comparison of micro-FTIR and differential scanning calorimetry technique. Water Research X, 100460, 2025

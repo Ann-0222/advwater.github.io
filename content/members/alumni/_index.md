@@ -2,6 +2,6 @@
 title = "Members"
 type = "alumni"
 file = "data.json"
-weight = 3
+weight = 4
 +++
 

@@ -1,33 +1,48 @@
 {{ define "main" }}
+{{ $gallery := .Site.GetPage "/gallery" }}
+{{ $data := $gallery.Resources.GetMatch $gallery.Params.file | transform.Unmarshal }}
+{{ $items := index $data "items" }}
+{{ $years := slice }}
+{{ range $items }}
+  {{ $match := findRE `([0-9]{4})` .description 1 }}
+  {{ if $match }}
+    {{ $year := index $match 0 }}
+    {{ if not (in $years $year) }}{{ $years = $years | append $year }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ $selectedYear := .Params.year | default (index $years 0) }}
+{{ $scratch := newScratch }}
 <main id="main">
-
-	<div class="container">
-		<div class="row topspace member">
-			<div class="col-sm-12">
-                {{ $data := .Resources.GetMatch .Params.file | transform.Unmarshal }} 
-
-                    <h2 class="section-title"><span>Gallery</span></h2>
-                    
-            </div>
-
-            <article class="maincontent">
-                <div class="container row">
-                {{ range $index, $area := index $data "items" }}        
-                    <div class="col-sm-12 text-center">
-                        {{ range $area.images }}
-                        <img style="width: {{ div 90 (len $area.images)}}%" class="img-gallery mx-auto d-block" src="{{ . }}" alt="{{ $area.description }}">
-                        {{ end }}
-                        <p style="text-align: center; padding-top: 10px;"><strong>{{ $area.description }}</strong></p>
-                    </div>
+  <div class="container">
+    <div class="row topspace member">
+      <article class="maincontent">
+        <div class="container row">
+          <div class="col-sm-12">
+            <h2 class="section-title gallery-title"><span>Gallery</span></h2>
+            <nav class="gallery-years text-center" aria-label="Gallery years">
+              {{ range $years }}
+                {{ $yearPage := printf "/gallery/%s" . | $.Site.GetPage }}
+                <a class="btn btn-default{{ if eq . $selectedYear }} active{{ end }}" href="{{ if eq . (index $years 0) }}{{ $gallery.RelPermalink }}{{ else }}{{ $yearPage.RelPermalink }}{{ end }}">{{ . }}</a>
+              {{ end }}
+            </nav>
+            <h2 class="section-title gallery-year-heading"><span>{{ $selectedYear }}</span></h2>
+          </div>
+          {{ range $items }}
+            {{ $item := . }}
+            {{ $match := findRE `([0-9]{4})` $item.description 1 }}
+            {{ if and $match (eq (index $match 0) $selectedYear) }}
+              <div class="col-sm-12 text-center">
+                {{ $scratch.Set "imageCount" (len $item.images) }}
+                {{ range $item.images }}
+                  <img style="width: {{ div 90 ($scratch.Get "imageCount")}}%" class="img-gallery mx-auto d-block" src="{{ . }}" alt="{{ $item.description }}">
                 {{ end }}
-                </div>
-            </article>
-
-			</div>
-		</div>
-
-	</div>	<!-- /container -->
-
+                <p style="text-align: center; padding-top: 10px;"><strong>{{ $item.description }}</strong></p>
+              </div>
+            {{ end }}
+          {{ end }}
+        </div>
+      </article>
+    </div>
+  </div>
 </main>
 {{ end }}
-

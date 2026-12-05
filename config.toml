@@ -41,6 +41,11 @@ publishDir = "docs"
     name = "professor"
     url = "/members/professor/"
     parent = "members"
+    weight = 1
+[[menu.main]]
+    name = "post-doc"
+    url = "/members/post_doc/"
+    parent = "members"
     weight = 2
 [[menu.main]]
     name = "students"
@@ -52,11 +57,6 @@ publishDir = "docs"
     url = "/members/alumni/"
     parent = "members"
     weight = 4
-[[menu.main]]
-    name = "post-doc"
-    url = "/members/post_doc/"
-    parent = "members"
-    weight = 5
 [[menu.main]]
     name = "research"
     url = "/research/"
